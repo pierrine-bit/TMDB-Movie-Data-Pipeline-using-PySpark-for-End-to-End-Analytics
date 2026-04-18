@@ -1,7 +1,7 @@
 
-# TMDB Movie Data Pipeline
+# TMDB Movie Data Pipeline using PySpark for End-to-End Analytics
 
-### PySpark-Based Data Engineering Workflow
+### A Modular Data Engineering Workflow using Bronze–Silver–Gold Architecture
 
 ---
 
