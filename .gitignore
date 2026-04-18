@@ -1,0 +1,22 @@
+# Data folders (generated)
+data/
+outputs/
+logs/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+# Temporary/editor files
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+

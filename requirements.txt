@@ -1,0 +1,5 @@
+pyspark
+requests
+matplotlib
+python-dotenv
+pandas
